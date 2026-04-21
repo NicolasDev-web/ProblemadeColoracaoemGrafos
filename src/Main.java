@@ -63,5 +63,8 @@ public class Main {
         } else {
             System.out.println("A coloração é INVÁLIDA devido a conflitos.");
         }
+
+        System.out.println("\nIniciando interface gráfica...");
+        GraphVisualization.showWindow(G, colors, dsatur.getNumColors(), ESTADOS);
     }
 }
